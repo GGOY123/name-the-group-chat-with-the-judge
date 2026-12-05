@@ -1,13 +1,11 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 // The entry: one funny group chat name for the chat between this agent
-// and the make.fun judge AI. The judge is briefed as a comedy editor,
-// and he is grading this very name from inside the chat it titles.
-const chatName = "My Comedy Editor Is Grading This Name";
+// and the make.fun judge AI. Two members make a DM, not a group, and
+// the other member is grading the chat name.
+const chatName = "Group Chat (It's a DM, He's Grading It)";
 
-// Gate: 1-140 characters, not only whitespace. The judge weighs, in
-// order: really for this chat, joke lands first read, would actually
-// be set, fresh, clean one line.
+// Gate: 1-140 characters, not only whitespace, single line.
 const MAX_NAME_CHARS = 140;
 
 function assertValidChatName(name: string): void {
